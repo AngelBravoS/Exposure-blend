@@ -1,4 +1,4 @@
-# Exposure Blend 1.4 para GIMP 3.x / 3.2
+# Exposure Blend para GIMP 3.x / 3.2
 
 Port y adaptación del clásico script **Exposure Blend** (originalmente desarrollado por J.D. Smith para GIMP 2.x) para hacerlo totalmente compatible con la API **Script-Fu v3** y el motor **GEGL** de **GIMP 3.2**.
 
@@ -31,17 +31,17 @@ En GIMP 3.x, los complementos Script-Fu v3 deben ubicarse dentro de la carpeta `
 
 1. Crea el directorio del complemento en tu carpeta de configuración de GIMP 3.2:
    ```bash
-   mkdir -p ~/.config/GIMP/3.2/plug-ins/exposure-blend-1.4
+   mkdir -p ~/.config/GIMP/3.2/plug-ins/exposure-blend
    ```
 
-2. Copia el archivo `exposure-blend-1.4.scm` dentro de esa ruta:
+2. Copia el archivo `exposure-blend.scm` dentro de esa ruta:
    ```bash
-   cp exposure-blend-1.4.scm ~/.config/GIMP/3.2/plug-ins/exposure-blend-1.4/
+   cp exposure-blend.scm ~/.config/GIMP/3.2/plug-ins/exposure-blend/
    ```
 
 3. Asígnale permisos de ejecución:
    ```bash
-   chmod +x ~/.config/GIMP/3.2/plug-ins/exposure-blend-1.4/exposure-blend-1.4.scm
+   chmod +x ~/.config/GIMP/3.2/plug-ins/exposure-blend/exposure-blend.scm
    ```
 
 4. Reinicia GIMP 3.2. El menú aparecerá en **Filtros → Exposure Blend**.
